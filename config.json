@@ -1,0 +1,85 @@
+{
+  "site": {
+    "name": "Căsuța lui Filip",
+    "tagline_ro": "Escape the ordinary. Embrace the moment.",
+    "tagline_en": "Escape the ordinary. Embrace the moment.",
+    "location_label": "Valea Doftanei · Prahova · România"
+  },
+
+  "contact": {
+    "address": "Valea Doftanei, Prahova",
+    "maps_url": "https://maps.app.goo.gl/iGkHCDxdeDPLu5MT8",
+    "phone": "+40 722 557 313",
+    "phone_href": "40722557313",
+    "email": "casutaluifilip@outlook.com",
+    "instagram": "@casutaluifilip",
+    "instagram_url": "https://www.instagram.com/casutaluifilip",
+    "checkin_time": "15:00",
+    "checkout_time": "11:00"
+  },
+
+  "about": {
+    "title_ro": "Un refugiu de poveste, în inima naturii",
+    "title_en": "A Fairytale Retreat in the Heart of Nature",
+    "description_ro": "Ascunsă în peisajul pitoresc din Valea Doftanei, Căsuța lui Filip este locul în care confortul modern se împletește armonios cu liniștea naturii. Cu arhitectură A-frame, priveliști superbe spre munți și pădure și spații amenajate pentru relaxare, cabana te invită să evadezi din rutina zilnică.\n\nFie că vii pentru un weekend în doi, o vacanță alături de familie sau câteva zile petrecute cu prietenii, aici vei găsi cadrul perfect pentru momente speciale și amintiri de neuitat.",
+    "description_en": "Nestled in the picturesque surroundings of Valea Doftanei, Căsuța lui Filip is where modern comfort blends harmoniously with the peaceful beauty of nature. Featuring a charming A-frame design, breathtaking mountain and forest views, and thoughtfully designed spaces for relaxation, our cabin invites you to escape the everyday hustle and embrace a slower pace of life.\n\nWhether you're planning a romantic weekend getaway, a family holiday, or a few relaxing days with friends, you'll find the perfect setting here to create special moments and unforgettable memories.",
+    "description2_ro": "Căsuța lui Filip îmbină confortul unei locuințe moderne cu farmecul unei escapade în natură. Cabana poate găzdui până la 6 persoane și dispune de 3 dormitoare confortabile, un living primitor, 4 băi și o bucătărie complet utilată, pregătită pentru toate momentele petrecute împreună.\n\nLa exterior, te așteaptă o grădină generoasă de aproximativ 3.000 mp, două terase și un foișor amenajat ca zonă de relaxare, care poate fi închis în sezonul rece și beneficiază de sursă de încălzire.\n\nPentru seri memorabile, ai la dispoziție un firepit perfect pentru momente petrecute în jurul focului, grătar atât pe gaz, cât și pe lemne, iar cei mici se pot bucura de propriul loc de joacă.\n\nFie că alegi să te relaxezi pe terasă, să petreci timp alături de cei dragi în foișor sau să te bucuri de aerul curat în grădina generoasă, fiecare colț al Căsuței lui Filip este gândit pentru relaxare, confort și voie bună.\n\nTu aduci oamenii dragi. Noi îți oferim cadrul perfect pentru amintiri frumoase.",
+    "description2_en": "Căsuța lui Filip combines the comfort of a modern home with the charm of a nature retreat. Accommodating up to 6 guests, the cabin features 3 comfortable bedrooms, a welcoming living room, 4 bathrooms, and a fully equipped kitchen, ready for every moment spent together.\n\nOutside, you'll discover a spacious garden of approximately 3,000 sqm, two terraces, and a charming gazebo designed as a relaxation area. During the colder months, the gazebo can be fully enclosed and features a heating source, allowing you to enjoy it throughout the year.\n\nFor unforgettable evenings, guests can gather around the firepit, enjoy a barbecue using either the gas or wood-fired grill, while little ones have their own dedicated playground to explore and enjoy.\n\nWhether you're unwinding on the terrace, spending quality time with loved ones in the gazebo, or enjoying the fresh mountain air in the spacious garden, every corner of Căsuța lui Filip is designed to offer comfort, relaxation, and memorable experiences.\n\nBring your loved ones. We'll take care of the perfect setting for unforgettable memories.",
+    "features": [
+      { "icon": "✨", "title_ro": "Design A-frame",      "title_en": "A-frame design",   "desc_ro": "Confort modern în natură",        "desc_en": "Modern comfort in nature" },
+      { "icon": "⛰️", "title_ro": "Priveliști montane",   "title_en": "Mountain views",   "desc_ro": "Munte și pădure de jur împrejur", "desc_en": "Mountains and forest all around" },
+      { "icon": "🔥", "title_ro": "Firepit & grătar",     "title_en": "Firepit & BBQ",    "desc_ro": "Seri în jurul focului",           "desc_en": "Evenings around the fire" },
+      { "icon": "🌳", "title_ro": "Grădină ~3.000 mp",    "title_en": "~3,000 sqm garden","desc_ro": "Foișor, terase și loc de joacă",  "desc_en": "Gazebo, terraces & playground" }
+    ]
+  },
+
+  "gallery": [
+    { "src": "assets/gallery1.jpg", "alt_ro": "Căsuța lui Filip",   "alt_en": "Căsuța lui Filip" },
+    { "src": "assets/gallery2.jpg", "alt_ro": "Cabana la apus",     "alt_en": "Cabin at sunset" },
+    { "src": "assets/gallery3.jpg", "alt_ro": "Interior modern",    "alt_en": "Modern interior" },
+    { "src": "assets/gallery4.jpg", "alt_ro": "Foișor & terasă",    "alt_en": "Gazebo & terrace" },
+    { "src": "assets/gallery5.jpg", "alt_ro": "Grădină & firepit",  "alt_en": "Garden & firepit" }
+  ],
+
+  "images": {
+    "hero": "assets/hero1.jpg",
+    "about": "assets/about.jpg",
+    "hero_slides": [
+      "assets/hero1.jpg",
+      "assets/hero2.jpg",
+      "assets/hero3.jpg",
+      "assets/gallery4.jpg"
+    ],
+    "hero_video": ""
+  },
+
+  "calendar": {
+    "ical_booking_url": "",
+    "ical_airbnb_url": "",
+    "manually_blocked": []
+  },
+
+  "pricing": {
+    "weekday": 1200,
+    "weekend": 1500,
+    "currency": "RON",
+    "min_nights": 2,
+    "weekend_days": [5, 6, 0]
+  },
+
+  "reviews_url": "https://maps.app.goo.gl/iGkHCDxdeDPLu5MT8",
+  "reviews": [],
+
+  "whatsapp": {
+    "phone": "40722557313",
+    "message_ro": "Bună ziua! Am văzut site-ul Căsuța lui Filip și aș dori mai multe informații despre disponibilitate.",
+    "message_en": "Hello! I saw the Căsuța lui Filip website and I would like more information about availability."
+  },
+
+  "booking": {
+    "emailjs_service_id": "",
+    "emailjs_template_id": "",
+    "emailjs_public_key": "",
+    "owner_email": "casutaluifilip@outlook.com"
+  }
+}
