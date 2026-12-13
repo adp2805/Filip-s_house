@@ -77,9 +77,9 @@
   },
 
   "booking": {
-    "emailjs_service_id": "",
-    "emailjs_template_id": "",
-    "emailjs_public_key": "",
+    "emailjs_service_id": "service_46fkwxp",
+    "emailjs_template_id": "template_u479z31",
+    "emailjs_public_key": "CWKeiF57TLzPc1Lce",
     "owner_email": "casutaluifilip@outlook.com"
   }
 }
